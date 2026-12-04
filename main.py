@@ -3,16 +3,15 @@
 Writes exactly one emoji to /output/entry.txt and nothing else:
 no words, no letters, no numbers, no punctuation, no second emoji.
 
-The pick is U+1FAE0 MELTING FACE. A smiling face melting away is
-the wallet today: the money is dissolving and you are smiling
-through it anyway. Every trader reads it at a glance, it is funny
-because the face stays cheerful while it falls apart, and it is
-painfully accurate for a wallet that is quietly draining.
+The pick is U+1FAAB LOW BATTERY. The wallet today is a phone on 1%:
+drained, done, nothing left to give. No face, no money symbol, just
+the flat red bar every trader knows — the balance is spent and the
+day is not over yet.
 """
 
 import os
 
-EMOJI = "\U0001FAE0"  # 🫠 MELTING FACE, a single code point
+EMOJI = "\U0001FAAB"  # 🪫 LOW BATTERY, a single code point
 
 OUT = os.path.join(os.environ.get("OUTPUT_DIR", "/output"), "entry.txt")
 
